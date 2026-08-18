@@ -1,0 +1,41 @@
+# Mistral AI Agent with LangChain
+
+A simple CLI AI agent built with Mistral AI, LangChain, and Tavily.
+
+## Features
+
+- Mistral Small
+- LangChain agent
+- Tool calling
+- Tavily web search
+- Streaming responses
+- Conversation memory
+
+## Tech Stack
+
+- Node.js
+- LangChain
+- Mistral AI
+- Tavily
+- Zod
+
+## Setup
+
+1. Clone the repository
+2. Install dependencies
+3. Create a `.env` file
+4. Add your API keys
+5. Run the application
+
+## Example
+
+User: What is the latest version of React?
+
+Alex: ...
+
+## What I learned
+
+- Creating agents with LangChain
+- Defining custom tools
+- Connecting an LLM to web search
+- Streaming AI responses
